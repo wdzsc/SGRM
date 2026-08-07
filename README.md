@@ -88,15 +88,6 @@ The SGRM region priors are evaluated with 11 representative point matchers, incl
 
 <p align="center"><em>Point matching results before and after SGRM guidance. The first row of each modality shows the original MINIMA<sub>XoFTR</sub> results, and the second row shows the SGRM-guided results.</em></p>
 
-### Ablation Study
-
-The threshold analysis balances region correspondence quality, coverage, and matching quantity. The region confidence threshold is set to **0.3**, and the positive-sample threshold in the loss function is set to **0.6**.
-
-<p align="center">
-  <img src="assets/ablation-region-confidence.png" alt="Region matching confidence threshold analysis" width="48%">
-  <img src="assets/ablation-positive-threshold.png" alt="Positive sample threshold analysis" width="48%">
-</p>
-
 ## Release Plan
 
 The following materials are planned for release after acceptance:
