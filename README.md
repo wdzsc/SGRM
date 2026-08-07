@@ -133,7 +133,7 @@ The final citation will be added after publication. For the current manuscript, 
 
 ## Contact
 
-For questions about this work, please contact **Jun Liu** at `liujunand@whu.edu.cn` or **Wei Wang** at `kinggreat24@whu.edu.cn`.
+For questions about this work, please contact **Shaochen Zhang** at `shaochenzhang@whu.edu.cn`.
 
 ## License
 
