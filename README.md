@@ -45,14 +45,6 @@ SGRM consists of four main stages:
 4. **Region-to-point matching**  
    Existing point matchers are applied independently within mutually matched region pairs, and the resulting local correspondences are merged to obtain the final pixel-level matches.
 
-## Highlights
-
-- A semantic-guided region-to-point framework designed for multimodal remote sensing imagery.
-- Explicit semantic-category constraints that reduce the region correspondence search space at its source.
-- A cross-modal region descriptor combining structural, semantic, positional, geometric, and category information.
-- A plug-and-play region prior that can guide handcrafted, learned sparse, detector-free, and dense point matchers.
-- Improved region correspondence quality and coverage, together with more accurate and spatially complete point matches.
-
 ## Experiments
 
 The method is evaluated on four representative multimodal matching scenarios:
